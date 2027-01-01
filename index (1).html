@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AppDrop - Download our app</title>
+    <meta name="description" content="Download the latest Android app directly to your device." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23b9df56'/%3E%3Cpath d='M32 16v28m0 0-10-10m10 10 10-10M18 52h28' fill='none' stroke='%2319211d' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav-wrap">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#" aria-label="AppDrop home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 5-5m-5 5L7 10M5 20h14" /></svg>
+          </span>
+          <span>AppDrop</span>
+        </a>
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#download">Download</a>
+        </div>
+        <label class="upload-button" for="apk-input">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7 9m5-5 5 5M5 20h14" /></svg>
+          Upload APK
+        </label>
+        <input id="apk-input" type="file" accept=".apk,application/vnd.android.package-archive" hidden />
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-glow hero-glow-one"></div>
+        <div class="hero-glow hero-glow-two"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="status-pill"><span></span> Latest version available</div>
+            <h1>Get more done.<br /><em>Anywhere.</em></h1>
+            <p class="hero-lead">Download our Android app and take everything you need with you. Fast, secure, and built for everyday use.</p>
+            <div class="download-actions" id="download">
+              <a class="download-button" id="download-button" href="app.apk" download="app.apk">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14" /></svg>
+                <span>
+                  <small id="download-label">Download for Android</small>
+                  <strong id="version-label">v1.0.0</strong>
+                </span>
+              </a>
+              <div class="file-meta" id="file-meta">
+                <span>APK</span>
+                <span id="file-size">Add app.apk before publishing</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="phone-stage" aria-label="App preview">
+            <div class="orb orb-one"></div>
+            <div class="orb orb-two"></div>
+            <div class="phone">
+              <div class="phone-speaker"></div>
+              <div class="phone-screen">
+                <div class="app-header">
+                  <div class="mini-logo">
+                    <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14" /></svg>
+                  </div>
+                  <button aria-label="Notifications">
+                    <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4" /></svg>
+                  </button>
+                </div>
+                <div class="welcome">
+                  <small>Welcome back</small>
+                  <strong>My workspace</strong>
+                </div>
+                <div class="progress-card">
+                  <div class="progress-top">
+                    <span>Today's progress</span>
+                    <strong>72%</strong>
+                  </div>
+                  <div class="progress-track"><span></span></div>
+                </div>
+                <div class="phone-section-title">
+                  <strong>Quick actions</strong>
+                  <span>See all</span>
+                </div>
+                <div class="action-grid">
+                  <div class="action-card">
+                    <span class="action-icon purple"><svg viewBox="0 0 24 24"><path d="M4 20V10l8-6 8 6v10M9 20v-6h6v6" /></svg></span>
+                    <strong>Explore</strong>
+                  </div>
+                  <div class="action-card">
+                    <span class="action-icon orange"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h8M8 13h5" /></svg></span>
+                    <strong>Projects</strong>
+                  </div>
+                </div>
+                <div class="activity-card">
+                  <div class="activity-icon"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18" /></svg></div>
+                  <div><strong>New activity</strong><small>Just now</small></div>
+                  <span class="activity-arrow">›</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features" id="features">
+        <div class="container">
+          <div class="section-heading">
+            <span>Why choose us</span>
+            <h2>Made for a smoother day</h2>
+          </div>
+          <div class="feature-grid">
+            <article>
+              <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" /></svg></div>
+              <h3>Fast and lightweight</h3>
+              <p>Optimized for quick installs and reliable performance on every device.</p>
+            </article>
+            <article>
+              <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" /><path d="m9 12 2 2 4-4" /></svg></div>
+              <h3>Safe to install</h3>
+              <p>Download directly from the official source, with no third-party stores.</p>
+            </article>
+            <article>
+              <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" /></svg></div>
+              <h3>Always up to date</h3>
+              <p>Get the newest features and improvements in one easy download.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <a class="brand" href="#">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 5-5m-5 5L7 10M5 20h14" /></svg>
+          </span>
+          <span>AppDrop</span>
+        </a>
+        <p>© 2027 AppDrop. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">APK selected successfully</div>
+    <script src="script.js"></script>
+  </body>
+</html>

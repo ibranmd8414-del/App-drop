@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101626">
+  <title>Coin Catcher</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">MINI ARCADE</p>
+        <h1>Coin Catcher</h1>
+        <p class="tagline">Sikke pakdo, bombs se bacho!</p>
+      </div>
+      <div class="score-card" aria-live="polite">
+        <span>SCORE</span>
+        <strong id="score">0</strong>
+      </div>
+    </header>
+
+    <section class="stats" aria-label="Game stats">
+      <div class="stat"><span>❤️ Lives</span><strong id="lives">3</strong></div>
+      <div class="stat"><span>🏆 Best</span><strong id="best">0</strong></div>
+    </section>
+
+    <div class="board-wrap">
+      <canvas id="game" width="480" height="640" aria-label="Coin Catcher game area"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="modal">
+          <div class="modal-icon" id="modalIcon">🪙</div>
+          <h2 id="modalTitle">Ready ho?</h2>
+          <p id="modalText">Basket ko move karke coins pakdo. Bombs se bachna!</p>
+          <button id="startButton" type="button">Khelna shuru karo</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="touch-controls" aria-label="Touch controls">
+      <button id="leftButton" type="button" aria-label="Move left">◀</button>
+      <span>Move</span>
+      <button id="rightButton" type="button" aria-label="Move right">▶</button>
+    </div>
+
+    <p class="help">Keyboard: ← → ya A / D &nbsp;·&nbsp; Phone: buttons dabao ya game area par drag karo</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
